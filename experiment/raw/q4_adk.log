@@ -1,0 +1,121 @@
+[user]: Опиши шосту нормальну форму (6НФ)
+[adk_agent]: 
+[tool_call: lookup_normal_form({"name": "6nf"})]
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_3427975716105603047",
+          "args": {
+            "name": "6nf"
+          },
+          "name": "lookup_normal_form"
+        },
+        "thoughtSignature": "EpYBCpMBAWkUfRNIvrnkDy4BKYtRq4nnE2VHFcdjLBgQM8Myk-BPUC95aAFbI7LqOfAdgqVJdCD1rvom-CgnNz2I5Ta72Zp88UG6eUVq7QSXY8KI6hmQTG3h5EzmV9EMBl5pZbv3nIg2by4ZlpzYf5XgM4nnyKe6EkcrhjEWSraWEAho8LglWOJcv9SF5eUwLqZZb1T1DUHk"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 19,
+    "promptTokenCount": 587,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 587
+      }
+    ],
+    "totalTokenCount": 606
+  },
+  "invocationId": "e-822d6d0e-6280-4ef9-be6f-6fd1be27548f",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "8959edd8-8121-42c5-aab0-aeda3da5d9ba",
+  "timestamp": 1795707067.5546722
+}
+
+[tool_response: lookup_normal_form -> {"result": "NOT_FOUND: no verified information about '6nf'."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_3427975716105603047",
+          "name": "lookup_normal_form",
+          "response": {
+            "result": "NOT_FOUND: no verified information about '6nf'."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-822d6d0e-6280-4ef9-be6f-6fd1be27548f",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "de81247b-b3df-4480-966d-143a6d1f7e8e",
+  "timestamp": 1795707067.557004
+}
+Перевірених даних про шосту нормальну форму (6НФ) у моїй базі даних немає.
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "text": "\u041f\u0435\u0440\u0435\u0432\u0456\u0440\u0435\u043d\u0438\u0445 \u0434\u0430\u043d\u0438\u0445 \u043f\u0440\u043e \u0448\u043e\u0441\u0442\u0443 \u043d\u043e\u0440\u043c\u0430\u043b\u044c\u043d\u0443 \u0444\u043e\u0440\u043c\u0443 (6\u041d\u0424) \u0443 \u043c\u043e\u0457\u0439 \u0431\u0430\u0437\u0456 \u0434\u0430\u043d\u0438\u0445 \u043d\u0435\u043c\u0430\u0454.",
+        "thoughtSignature": "EpYBCpMBAWkUfRP_nBnQXWflYU8ss_c5eOAVUeuyImUSHTD-4_TzWpOFfIltQkuHGqomt7Dq3n337Bnn56q-b4auD5VNY73srSVFCtMabC7STTdioyS7EfMGreuwBjpV6AfGwHUvGgcpj_YZm7hyngoExsO80kPV2RZbGV7xQOulVH7xIk3MvI6d21jLhPGYUIg84hhPrROg"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 25,
+    "promptTokenCount": 633,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 633
+      }
+    ],
+    "totalTokenCount": 658
+  },
+  "invocationId": "e-822d6d0e-6280-4ef9-be6f-6fd1be27548f",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "f136b12f-12fa-4d48-9aae-a232a103ceba",
+  "timestamp": 1795707074.1046798
+}
+
+
+Session: be6ce271-cb1f-4d4d-ac32-b020721b7ac6
+  Resume with: agents-cli run "<message>" --session-id be6ce271-cb1f-4d4d-ac32-b020721b7ac6
+ADK wall time: 7.89 s

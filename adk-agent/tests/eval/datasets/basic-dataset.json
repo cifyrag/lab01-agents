@@ -1,0 +1,31 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "general_question",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Що таке нормалізація реляційної бази даних?"}]
+      }
+    },
+    {
+      "eval_case_id": "compare_two_forms",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Порівняй 3НФ і НФБК"}]
+      }
+    },
+    {
+      "eval_case_id": "missing_form",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Опиши шосту нормальну форму (6НФ)"}]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [{"text": "Перевірених даних про шосту нормальну форму (6НФ) немає."}]
+        }
+      }
+    }
+  ]
+}
